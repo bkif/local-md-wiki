@@ -1,0 +1,1 @@
+"""Local MD Wiki package."""
